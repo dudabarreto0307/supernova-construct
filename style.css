@@ -22,7 +22,7 @@
 
 body {
     width: 100%;
-    overflow: hidden;
+    /* overflow: hidden; */
     background-color: var(--fundo);
 }
 
@@ -190,7 +190,7 @@ header img {
     width: 100%;
     margin-bottom: 80px;
     border-radius: 28px;
-    overflow: hidden;
+    overflow: hidden ;
     border: 2px solid rgba(255, 184, 0, 0.8);
     box-shadow:
         0 0 20px rgba(255, 184, 0, 0.45),
@@ -252,7 +252,7 @@ footer{
 .titulo_footer{
     font-family: "Orbitro", sans-serif;
     color: var(--azul);
-    bottom: 20px;
+    margin-bottom: 20px;
     text-transform: uppercase;
     font-size: 14px;
 }
@@ -275,7 +275,7 @@ list-style: none
     margin-bottom: 10px;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: start;
     gap: 5px;
 }
 
